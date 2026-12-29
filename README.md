@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F4F3A,100:8FB573&height=200&section=header&text=Swati%20Priyambda&fontSize=48&fontColor=F5EBD7&fontAlignY=35" width="100%" alt="Swati Priyambda" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0052D4,50:0099F7,100:00E5FF&height=200&section=header&text=Swati%20Priyambda&fontSize=48&fontColor=FFFFFF&fontAlignY=35" width="100%" alt="Swati Priyambda" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8FB573&center=true&vCenter=true&width=600&lines=CSE+(AI)+undergrad+at+IGDTUW;I+build+full-stack+and+GenAI+apps;Usually+solving+something+in+Java" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0099F7&center=true&vCenter=true&width=600&lines=CSE+(AI)+undergrad+at+IGDTUW;I+build+full-stack+and+GenAI+apps;Usually+solving+something+in+Java" alt="What I do" />
 
-![Profile views](https://komarev.com/ghpvc/?username=Swatip03&label=Profile+views&color=4F6F45&style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=Swatip03&label=Profile+views&color=0052D4&style=for-the-badge)
 
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Swatip03)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2F4F3A?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/swati-priyambda-164b30293/)
-[![Email](https://img.shields.io/badge/Email-4F6F45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyambda1307@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-6B8F5A?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Swatip1307/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-8FB573?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/priyambt776)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0052D4?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/swati-priyambda-164b30293/)
+[![Email](https://img.shields.io/badge/Email-0077E6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyambda1307@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0099F7?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Swatip1307/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-00B8D4?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/priyambt776)
 
 </div>
 
@@ -19,7 +19,8 @@
 I'm a B.Tech CSE (AI) student at IGDTUW, Delhi, graduating in 2027. I like taking an idea and turning it into something people can actually use, and I enjoy the problem-solving behind it just as much.
 
 - 🔭 Building with React, Node.js, FastAPI and LLM APIs
-- 📄 Research on laptop price prediction, accepted at SMARTCOM 2025
+- 🤖 I also enjoy working on ML models: exploring data, training, tuning and seeing what actually improves them
+- 🌱 Always looking forward to learning new technologies
 - 🧩 600+ DSA problems solved across LeetCode and GeeksforGeeks
 
 ## 🛠️ Toolbox
@@ -77,9 +78,9 @@ Git · VS Code · PyCharm · Jupyter · IntelliJ IDEA · Render · Docker
 <div align="center">
 
 <a href="https://leetcode.com/u/Swatip1307/">
-  <img src="https://leetcard.jacoblin.cool/Swatip1307?theme=forest&font=Fira%20Code&ext=contest" alt="LeetCode stats" />
+  <img src="https://leetcard.jacoblin.cool/Swatip1307?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8FB573,100:2F4F3A&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:0099F7,100:0052D4&height=100&section=footer" width="100%" alt="" />
 
 </div>
