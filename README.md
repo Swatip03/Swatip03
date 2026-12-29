@@ -1,15 +1,16 @@
-<!-- Replace LEETCODE_USERNAME and GFG_USERNAME everywhere (use Ctrl+H), then delete this line -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F4F3A,100:8FB573&height=200&section=header&text=Hi,%20I'm%20Swati&fontSize=48&fontColor=F5EBD7&fontAlignY=35" width="100%" alt="Hi, I'm Swati" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F4F3A,100:8FB573&height=200&section=header&text=Swati%20Priyambda&fontSize=48&fontColor=F5EBD7&fontAlignY=35" width="100%" alt="Swati Priyambda" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8FB573&center=true&vCenter=true&width=600&lines=CSE+(AI)+undergrad+at+IGDTUW;I+build+full-stack+and+GenAI+apps;Usually+solving+something+in+Java" alt="What I do" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2F4F3A?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/swati-priyambda-164b30293)
+![Profile views](https://komarev.com/ghpvc/?username=Swatip03&label=Profile+views&color=4F6F45&style=for-the-badge)
+
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Swatip03)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2F4F3A?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/swati-priyambda-164b30293/)
 [![Email](https://img.shields.io/badge/Email-4F6F45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyambda1307@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-6B8F5A?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/LEETCODE_USERNAME/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-8FB573?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/GFG_USERNAME/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-6B8F5A?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Swatip1307/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-8FB573?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/priyambt776)
 
 </div>
 
@@ -23,23 +24,42 @@ I'm a B.Tech CSE (AI) student at IGDTUW, Delhi, graduating in 2027. I like takin
 
 ## 🛠️ Toolbox
 
-<div align="center">
+> Click a section to open it 👇
 
-**Languages**
+<details open>
+<summary><b>💻 Programming Languages</b></summary>
+<br>
 
-<img src="https://skillicons.dev/icons?i=java,py,js,ts" alt="Java, Python, JavaScript, TypeScript" />
+Java · Python · SQL · TypeScript
+</details>
 
-**Web & Backend**
+<details>
+<summary><b>📚 CS Fundamentals</b></summary>
+<br>
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,express,fastapi,flask,mongodb,docker" alt="HTML, CSS, Tailwind, React, Node.js, Express, FastAPI, Flask, MongoDB, Docker" />
+Object-Oriented Programming (OOP) · Data Structures and Algorithms · Operating Systems · DBMS · Computer Networks · Software Engineering
+</details>
 
-**ML & Tools**
+<details>
+<summary><b>🌐 Web Development</b></summary>
+<br>
 
-<img src="https://skillicons.dev/icons?i=sklearn,git,github,vscode,idea,pycharm" alt="scikit-learn, Git, GitHub, VS Code, IntelliJ IDEA, PyCharm" />
+HTML · CSS · JavaScript · React · Node.js · Express.js · Tailwind CSS · FastAPI · MongoDB
+</details>
 
-</div>
+<details>
+<summary><b>📊 Libraries & Frameworks</b></summary>
+<br>
 
-**CS fundamentals:** DSA, OOP, Operating Systems, DBMS, Computer Networks, Software Engineering
+NumPy · Pandas · Seaborn · Matplotlib · Flask · scikit-learn
+</details>
+
+<details>
+<summary><b>🧰 Tools</b></summary>
+<br>
+
+Git · VS Code · PyCharm · Jupyter · IntelliJ IDEA · Render · Docker
+</details>
 
 ## ✨ Things I've built
 
@@ -56,8 +76,8 @@ I'm a B.Tech CSE (AI) student at IGDTUW, Delhi, graduating in 2027. I like takin
 
 <div align="center">
 
-<a href="https://leetcode.com/u/LEETCODE_USERNAME/">
-  <img src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=forest&font=Fira%20Code&ext=contest" alt="LeetCode stats" />
+<a href="https://leetcode.com/u/Swatip1307/">
+  <img src="https://leetcard.jacoblin.cool/Swatip1307?theme=forest&font=Fira%20Code&ext=contest" alt="LeetCode stats" />
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8FB573,100:2F4F3A&height=100&section=footer" width="100%" alt="" />
