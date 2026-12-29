@@ -31,7 +31,7 @@ I'm a B.Tech CSE (AI) student at IGDTUW, Delhi, graduating in 2027. I like takin
 <summary><b>💻 Programming Languages</b></summary>
 <br>
 
-Java · Python · SQL · TypeScript
+Java · Python · SQL 
 </details>
 
 <details>
